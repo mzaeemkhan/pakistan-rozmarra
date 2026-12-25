@@ -27,7 +27,7 @@ A sole proprietor does not register with SECP. They register with FBR for an NTN
 2. Reserve a name. Have two or three choices ready.
 3. Fill in the incorporation application and upload the documents.
 4. Pay the fee online or by bank challan.
-5. Download the certificate of incorporation, then get the NTN from FBR and open a bank account.
+5. Get the certificate of incorporation, then get the NTN from FBR and open a bank account.
 
 Typical time: name 1 to 2 working days, incorporation 3 to 7 working days, everything including the bank account 2 to 4 weeks.
 

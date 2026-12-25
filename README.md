@@ -1,6 +1,6 @@
 # Rozmarra: Pakistan daily life
 
-"Rozmarra" (روزمرہ) means "everyday" in Urdu. This Claude plugin has 33 skills that answer everyday questions about Pakistan, from an electricity bill estimate to an article of the Constitution.
+"Rozmarra" (روزمرہ) means "everyday" in Urdu. It is a set of 33 skills that answer everyday questions about Pakistan, from an electricity bill estimate to an article of the Constitution.
 
 ## How it works
 

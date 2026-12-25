@@ -12,7 +12,7 @@ Recipes are in `references/recipes.md`. Each has a heading with its name.
 - **dessert:** Gulab Jamun, Kheer, Jalebi, Barfi, Ras Malai, Gajar Ka Halwa, Sheer Khurma
 - **beverage:** Lassi, Rooh Afza, Kashmiri Chai, Doodh Patti
 - **breakfast:** Halwa Puri, Paratha with Egg, Channay
-- **street food:** Gol Gappay, Bun Kebab, Roll Paratha, Dahi Phulki
+- **street food:** Gol Gappay, Kebab Burger (بن کباب), Roll Paratha, Dahi Phulki
 - **condiment:** Raita, Green Chutney, Imli Chutney, Achaar (Mixed Pickle)
 
 1. If the user names a dish, open its heading and give the ingredients, then numbered steps.

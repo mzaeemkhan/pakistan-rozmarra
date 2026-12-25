@@ -942,28 +942,28 @@ Steps:
 
 Tips: Also called pani puri or puchka: the pani recipe is what makes or breaks it.
 
-## Bun Kebab
+## Kebab Burger (بن کباب)
 
 street food. Serves 4. Prep 15 min, cook 15 min. Difficulty: easy.
 
 Ingredients:
 
-- 4 burger buns
+- 4 burger rolls
 - 4 shami kebabs (or aloo tikki)
 - Chutney: imli + green chutney mixed
 - 1 onion (sliced rings)
 - Lettuce leaves
-- Beaten egg for coating bun
+- Beaten egg for coating roll
 
 Steps:
 
-1. Toast buns on tawa with butter
-2. Dip bun in beaten egg, cook egg side on tawa until set
+1. Toast rolls on tawa with butter
+2. Dip roll in beaten egg, cook egg side on tawa until set
 3. Cook shami kebabs on tawa until hot
-4. Assemble: bun, chutney, kebab, onion rings, lettuce, more chutney, top bun
+4. Assemble: roll, chutney, kebab, onion rings, lettuce, more chutney, top roll
 5. Wrap in paper like street vendors do
 
-Tips: Karachi bun kebab is THE street food: dipped in egg wash is the authentic way.
+Tips: Karachi kebab burger is THE street food: dipped in egg wash is the authentic way.
 
 ## Roll Paratha
 

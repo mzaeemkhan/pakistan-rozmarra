@@ -1,10 +1,10 @@
-# Packages
+# Internet plans
 
 Prices are in rupees per month. "Checked" shows when a price was last confirmed. "Estimate" rows are older and unconfirmed.
 
 ## PTCL
 
-| Package | Mbps | Data | Price | Status | Note |
+| Plan | Mbps | Data | Price | Status | Note |
 |---|---|---|---|---|---|
 | CharJi 8 | 8 | Unlimited | 1,799 | Estimate | - |
 | CharJi 15 | 15 | Unlimited | 2,299 | Estimate | - |
@@ -17,7 +17,7 @@ Prices are in rupees per month. "Checked" shows when a price was last confirmed.
 
 ## StormFiber
 
-| Package | Mbps | Data | Price | Status | Note |
+| Plan | Mbps | Data | Price | Status | Note |
 |---|---|---|---|---|---|
 | Storm 15 | 15 | Unlimited | 2,500 | Estimate | - |
 | Storm 30 | 30 | Unlimited | 3,500 | Estimate | - |
@@ -31,7 +31,7 @@ Prices are in rupees per month. "Checked" shows when a price was last confirmed.
 
 ## Nayatel
 
-| Package | Mbps | Data | Price | Status | Note |
+| Plan | Mbps | Data | Price | Status | Note |
 |---|---|---|---|---|---|
 | Naya 15 | 15 | Unlimited | 2,500 | Estimate | - |
 | Naya 25 | 25 | Unlimited | 3,200 | Estimate | - |
@@ -40,7 +40,7 @@ Prices are in rupees per month. "Checked" shows when a price was last confirmed.
 
 ## Transworld (TWA)
 
-| Package | Mbps | Data | Price | Status | Note |
+| Plan | Mbps | Data | Price | Status | Note |
 |---|---|---|---|---|---|
 | TWA 10 | 10 | Unlimited | 2,000 | Estimate | - |
 | TWA 25 | 25 | Unlimited | 3,000 | Estimate | - |
@@ -49,7 +49,7 @@ Prices are in rupees per month. "Checked" shows when a price was last confirmed.
 
 ## Fiberlink (Worldcall)
 
-| Package | Mbps | Data | Price | Status | Note |
+| Plan | Mbps | Data | Price | Status | Note |
 |---|---|---|---|---|---|
 | Basic 10 | 10 | Unlimited | 1,800 | Estimate | - |
 | Standard 25 | 25 | Unlimited | 2,800 | Estimate | - |
@@ -57,14 +57,14 @@ Prices are in rupees per month. "Checked" shows when a price was last confirmed.
 
 ## Cybernet
 
-| Package | Mbps | Data | Price | Status | Note |
+| Plan | Mbps | Data | Price | Status | Note |
 |---|---|---|---|---|---|
 | CyberFiber 25 | 25 | Unlimited | 3,000 | Estimate | - |
 | CyberFiber 50 | 50 | Unlimited | 4,500 | Estimate | - |
 
 ## Connect Communications
 
-| Package | Mbps | Data | Price | Status | Note |
+| Plan | Mbps | Data | Price | Status | Note |
 |---|---|---|---|---|---|
 | Connect 25 | 25 | Unlimited | 2,800 | Estimate | - |
 | Connect 50 | 50 | Unlimited | 4,200 | Estimate | - |
@@ -72,7 +72,7 @@ Prices are in rupees per month. "Checked" shows when a price was last confirmed.
 
 ## Optix (Redtone)
 
-| Package | Mbps | Data | Price | Status | Note |
+| Plan | Mbps | Data | Price | Status | Note |
 |---|---|---|---|---|---|
 | Optix 15 | 15 | Unlimited | 2,200 | Estimate | - |
 | Optix 30 | 30 | Unlimited | 3,200 | Estimate | - |
@@ -80,7 +80,7 @@ Prices are in rupees per month. "Checked" shows when a price was last confirmed.
 
 ## Wi-tribe
 
-| Package | Mbps | Data | Price | Status | Note |
+| Plan | Mbps | Data | Price | Status | Note |
 |---|---|---|---|---|---|
 | Freedom 4 | 4 | 150 GB | 1,500 | Estimate | - |
 | Freedom 8 | 8 | 300 GB | 2,200 | Estimate | - |
@@ -88,7 +88,7 @@ Prices are in rupees per month. "Checked" shows when a price was last confirmed.
 
 ## Jazz Home (4G)
 
-| Package | Mbps | Data | Price | Status | Note |
+| Plan | Mbps | Data | Price | Status | Note |
 |---|---|---|---|---|---|
 | Jazz Home 50GB | 20 | 50 GB | 1,200 | Estimate | - |
 | Jazz Home 100GB | 20 | 100 GB | 2,000 | Estimate | - |
@@ -96,7 +96,7 @@ Prices are in rupees per month. "Checked" shows when a price was last confirmed.
 
 ## Zong 4G
 
-| Package | Mbps | Data | Price | Status | Note |
+| Plan | Mbps | Data | Price | Status | Note |
 |---|---|---|---|---|---|
 | Zong MBB 60GB | 20 | 60 GB | 1,500 | Estimate | - |
 | Zong MBB 120GB | 20 | 120 GB | 2,500 | Estimate | - |
@@ -104,14 +104,14 @@ Prices are in rupees per month. "Checked" shows when a price was last confirmed.
 
 ## Telenor 4G
 
-| Package | Mbps | Data | Price | Status | Note |
+| Plan | Mbps | Data | Price | Status | Note |
 |---|---|---|---|---|---|
 | Telenor MiFi 50GB | 20 | 50 GB | 1,200 | Estimate | - |
 | Telenor MiFi 100GB | 20 | 100 GB | 2,000 | Estimate | - |
 
 ## Ufone 4G
 
-| Package | Mbps | Data | Price | Status | Note |
+| Plan | Mbps | Data | Price | Status | Note |
 |---|---|---|---|---|---|
 | Ufone Blaze 50GB | 20 | 50 GB | 1,100 | Estimate | - |
 | Ufone Blaze 100GB | 20 | 100 GB | 1,900 | Estimate | - |

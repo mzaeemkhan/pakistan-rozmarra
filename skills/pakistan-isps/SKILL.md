@@ -6,9 +6,9 @@ description: "Compares home internet providers in Pakistan by city, type, speed 
 # Home internet providers
 
 1. Ask for the city, the area and the speed or budget.
-2. Filter the providers that list the city, then find packages in `references/packages.md`.
+2. Filter the providers that list the city, then find plans in `references/plans.md`.
 3. Show rows marked "checked" first. For other rows, say that the price is an old estimate.
-4. Tell the user to confirm coverage at their exact address, the installation fee, taxes and any data cap with the provider. Coverage changes from street to street.
+4. Tell the user to confirm coverage at their exact address, the connection fee, taxes and any data cap with the provider. Coverage changes from street to street.
 
 | Provider | Type | Helpline | Cities listed | Website |
 |---|---|---|---|---|
@@ -29,6 +29,6 @@ description: "Compares home internet providers in Pakistan by city, type, speed 
 
 Helplines and city lists come from earlier listings. Older wireless providers, such as Wi-tribe, may have stopped serving some areas. Tell the user to confirm before they go to an office.
 
-A rough guide for speed: 10 to 20 Mbps for one or two people, 30 to 50 for a family with streaming, 100 and above for many devices, gaming downloads or large uploads. Ask about upload speed if the user works from home.
+A rough guide for speed: 10 to 20 Mbps for one or two people, 30 to 50 for a family with streaming, 100 and above for many devices, gaming or sending large files. Ask about upload speed if the user works from home.
 
 Do not recommend one provider as the best for everyone. Reliability depends on the local network, so suggest asking neighbours.

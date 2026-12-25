@@ -28,7 +28,7 @@ description: "Explains the flag, state emblem and national symbols of Pakistan, 
 | Symbol | Name | Urdu | Facts |
 |---|---|---|---|
 | Animal | Markhor (Capra falconeri) | مارخور | Wild goat with spiral horns, found in Chitral, Gilgit-Baltistan and other northern and western mountains. IUCN: Near Threatened |
-| Bird | Chukar partridge (Alectoris chukar) | چکور | Lives on rocky hills. Red beak and legs. In poetry it loves the moon |
+| Bird | Chukar partridge (Alectoris chukar) | چکور | Lives on rocky hills. Red beak and legs. In poems it loves the moon |
 | Flower | Jasmine (Jasminum officinale) | چنبیلی | White and fragrant. It forms the wreath on the emblem |
 | Tree | Deodar cedar (Cedrus deodara) | دیودار | Tall evergreen of the northern mountains |
 | Fruit | Mango | آم | Summer season. Well-known kinds are Sindhri, Chaunsa, Anwar Ratol and Langra |

@@ -29,7 +29,7 @@ The user does one of these:
 | Non-compliant | Not registered. Local SIMs stop working on it. |
 | Blocked or stolen | Reported stolen or cloned. Do not buy it. |
 
-A dual SIM phone has two IMEIs. Check both. Before buying a used phone, compare the IMEI on the box, in the settings and on *#06#.
+A dual SIM phone has two IMEIs. Check both. Before buying a used phone, compare the IMEI on the box, in the phone's About page and on *#06#.
 
 ## Bring a phone from abroad
 

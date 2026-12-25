@@ -6,7 +6,7 @@
 
 Each skill is a Markdown file with facts, tables and steps. Claude opens the skill that fits the question, reads the table and does the arithmetic. There are no scripts, no servers, no accounts and no keys.
 
-The skills hold reference data, not live data. Each one names its source and the date it was checked, and says which figures are estimates. For anything that changes, it names the official website or helpline where you can confirm.
+The skills hold reference data, not live data. Figures that change show the date they were checked, or are marked as older estimates. For these, the skills name the official website or helpline where you can confirm.
 
 ## Try it
 
@@ -83,4 +83,4 @@ The plugin collects no data, stores nothing and sends nothing anywhere. It has n
 
 ## License
 
-MIT. See LICENSE. Facts come from the public sources named in each skill. Tables taken from Wikipedia (districts, cities, visa rules) are available under CC BY-SA 4.0.
+MIT. See LICENSE. Facts come from public sources, named in the skills that hold figures or official data. Tables taken from Wikipedia (districts, cities, visa rules) are available under CC BY-SA 4.0.

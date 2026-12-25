@@ -9,7 +9,7 @@ The base tariff is the same for every distribution company and K-Electric.
 
 1. Ask for units used in the month, the sanctioned load in kW (printed on the bill), and the highest monthly use in the last 12 months. The bill prints the past months.
 2. Pick the group, in this order:
-   - Time of Use: the home has a peak and off-peak meter. Ask for both unit counts and use both rates.
+   - Time of Use: the home has a peak and off-peak meter. Ask for both unit counts and the maximum demand (MDI) in kW from the bill, and use both rates.
    - Lifeline: this month and each of the last 12 months are at or below 100 units.
    - Protected: this month and each of the last 6 months are at or below 200 units.
    - Unprotected: every other home.
@@ -17,7 +17,7 @@ The base tariff is the same for every distribution company and K-Electric.
    - Lifeline: all units at one lifeline rate, 3.95 up to 50 units or 7.74 up to 100.
    - Protected: the first 100 units at the first rate, the next 100 at the second rate.
    - Unprotected: ALL units at the rate of the slab that the total falls in. There is no benefit from lower slabs.
-4. Fixed charge = rate per kW × sanctioned load. Lifeline homes pay none.
+4. Fixed charge = rate per kW × sanctioned load. Lifeline homes pay none. For Time of Use, replace the sanctioned load with the higher of half the sanctioned load and the maximum demand.
 5. Add surcharges and adjustments per unit, then 18% GST.
 6. Show each line and call the result an estimate.
 
@@ -40,7 +40,7 @@ The base tariff is the same for every distribution company and K-Electric.
 | Time of Use, peak | any | 46.85 | 675 |
 | Time of Use, off-peak | any | 34.53 | 675 |
 
-Time of Use meters apply from 5 kW. Their fixed charge uses 50% of the sanctioned load or the actual maximum demand, whichever is higher. Where no fixed charge applies, the minimum bill is Rs 75 single phase or Rs 150 three phase.
+Time of Use meters apply from 5 kW. Where no fixed charge applies, the minimum bill is Rs 75 single phase or Rs 150 three phase.
 
 ## Added per unit
 

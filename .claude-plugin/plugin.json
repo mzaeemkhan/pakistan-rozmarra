@@ -1,0 +1,22 @@
+{
+  "name": "pakistan-rozmarra",
+  "displayName": "Rozmarra: Pakistan daily life",
+  "version": "1.0.0",
+  "description": "33 offline reference skills for daily life in Pakistan: income tax, electricity bills, token tax, zakat, passport, SECP, CNIC format, visas, postal codes, courts, the Constitution, census, recipes, Urdu and history. Every skill shows its source and date.",
+  "author": {
+    "name": "Zaeem Khan",
+    "url": "https://mzaeemkhan.com"
+  },
+  "homepage": "https://github.com/mzaeemkhan/pakistan-rozmarra",
+  "repository": "https://github.com/mzaeemkhan/pakistan-rozmarra",
+  "license": "MIT",
+  "keywords": [
+    "pakistan",
+    "urdu",
+    "income-tax",
+    "zakat",
+    "electricity-bill",
+    "constitution",
+    "passport"
+  ]
+}

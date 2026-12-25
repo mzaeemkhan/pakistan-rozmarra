@@ -1,0 +1,448 @@
+# Articles
+
+Titles follow the official edition. The indented line is a summary or a shortened form, not the full legal text.
+
+## Part I: Introductory
+
+- **1** The Republic and its territories
+  - Pakistan is a Federal Republic, the Islamic Republic of Pakistan. Its territories are the four provinces, the Islamabad Capital Territory, and other states and territories that are included. The tribal areas (FATA) are no longer listed.
+- **2** Islam to be State religion
+  - Islam shall be the State religion of Pakistan.
+- **2A** The Objectives Resolution to form part of substantive provisions
+- **3** Elimination of exploitation
+  - The State shall ensure the elimination of all forms of exploitation and the gradual fulfilment of the fundamental principle, from each according to his ability to each according to his work.
+- **4** Right of individuals to be dealt with in accordance with law, etc
+  - To enjoy the protection of law and to be treated in accordance with law is the inalienable right of every citizen, wherever he may be, and of every other person for the time being within Pakistan.
+- **5** Loyalty to State and obedience to Constitution and law
+  - Loyalty to the State is the basic duty of every citizen. Obedience to the Constitution and law is the inviolable obligation of every citizen.
+- **6** High treason
+  - High treason: abrogating, subverting or suspending the Constitution by force or other unconstitutional means, or helping someone do so. No court, including the Federal Constitutional Court, can validate it.
+
+## Part II: Fundamental Rights and Principles of Policy
+
+- **7** Definition of the State
+  - Defines "the State" for Part II: federal and provincial governments, Parliament, provincial assemblies, and local bodies that can impose a tax.
+- **8** Laws inconsistent with or in derogation of Fundamental Rights to be void
+  - Any law, or any custom or usage having the force of law, in so far as it is inconsistent with the rights conferred by this Chapter, shall, to the extent of such inconsistency, be void. The State shall not make any law which takes away or abridges the rights so conferred and any law made in contravention of this clause shall, to the extent of such contravention, be void.
+- **9** Security of person
+  - No person shall be deprived of life or liberty save in accordance with law.
+- **9A** Clean and healthy environment
+- **10** Safeguards as to arrest and detention
+  - No person who is arrested shall be detained in custody without being informed, as soon as may be, of the grounds for such arrest, nor shall he be denied the right to consult and be defended by a legal practitioner of his choice. Every person who is arrested and detained in custody shall be produced before a magistrate within a period of twenty-four hours of such arrest.
+- **10A** Right to fair trial
+  - For the determination of his civil rights and obligations or in any criminal charge against him a person shall be entitled to a fair trial and due process.
+- **11** Slavery, forced labour, etc., prohibited
+  - Slavery is non-existent and forbidden and no law shall permit or facilitate its introduction into Pakistan in any form. All forms of forced labour and traffic in human beings are prohibited. No child below the age of fourteen years shall be engaged in any factory or mine or any other hazardous employment.
+- **12** Protection against retrospective punishment
+  - No law shall authorize the punishment of a person for an act or omission that was not punishable by law at the time of the act or omission, and no person shall be subjected to a punishment more severe than that which could have been inflicted at the time the offence was committed.
+- **13** Protection against double punishment and self-incrimination
+  - No person shall be prosecuted or punished for the same offence more than once. No person shall, when accused of an offence, be compelled to be a witness against himself.
+- **14** Inviolability of dignity of man, etc
+  - The dignity of man and, subject to law, the privacy of home, shall be inviolable. No person shall be subjected to torture for the purpose of extracting evidence.
+- **15** Freedom of movement, etc
+  - Every citizen shall have the right to remain in, and, subject to any reasonable restriction imposed by law in the public interest, enter and move freely throughout Pakistan and to reside and settle in any part thereof.
+- **16** Freedom of assembly
+  - Every citizen shall have the right to assemble peacefully and without arms, subject to any reasonable restrictions imposed by law in the interest of public order.
+- **17** Freedom of association
+  - Every citizen shall have the right to form associations or unions, subject to any reasonable restrictions imposed by law in the interest of sovereignty or integrity of Pakistan, public order or morality.
+- **18** Freedom of trade, business or profession
+  - Subject to such qualifications, if any, as may be prescribed by law, every citizen shall have the right to enter upon any lawful profession or occupation, and to conduct any lawful trade or business.
+- **19** Freedom of speech, etc
+  - Every citizen shall have the right to freedom of speech and expression, and there shall be freedom of the press, subject to any reasonable restrictions imposed by law in the interest of the glory of Islam or the integrity, security or defence of Pakistan or any part thereof, friendly relations with foreign States, public order, decency or morality, or in relation to contempt of court, commission of or incitement to an offence.
+- **19A** Right to information
+  - Every citizen shall have the right to have access to information in all matters of public importance subject to regulation and reasonable restrictions imposed by law.
+- **20** Freedom to profess religion and to manage religious institutions
+  - Subject to law, public order and morality: (a) every citizen shall have the right to profess, practise and propagate his religion; and (b) every religious denomination and every sect thereof shall have the right to establish, maintain and manage its religious institutions.
+- **21** Safeguard against taxation for purposes of any particular religion
+  - No person shall be compelled to pay any special tax the proceeds of which are to be spent on the propagation or maintenance of any religion other than his own.
+- **22** Safeguards as to educational institutions in respect of religion, etc
+  - No person attending any educational institution shall be required to receive religious instruction, or take part in any religious ceremony, or attend religious worship, if such instruction, ceremony or worship relates to a religion other than his own.
+- **23** Provision as to property
+  - Every citizen shall have the right to acquire, hold and dispose of property in any part of Pakistan, subject to the Constitution and any reasonable restrictions imposed by law in the public interest.
+- **24** Protection of property rights
+  - No person shall be compulsorily deprived of his property save in accordance with law. No property shall be compulsorily acquired or taken possession of save for a public purpose, and save by the authority of law which provides for compensation therefor and either fixes the amount of compensation or specifies the principles on and the manner in which compensation is to be determined and given.
+- **25** Equality of citizens
+  - All citizens are equal before law and are entitled to equal protection of law. There shall be no discrimination on the basis of sex. Nothing in this Article shall prevent the State from making any special provision for the protection of women and children.
+- **25A** Right to education
+  - The State shall provide free and compulsory education to all children of the age of five to sixteen years in such manner as may be determined by law.
+- **26** Non-discrimination in respect of access to public places
+  - In respect of access to places of public entertainment or resort not intended for religious purposes only, there shall be no discrimination on the ground only of race, religion, caste, sex, residence or place of birth.
+- **27** Safeguard against discrimination in services
+  - No citizen otherwise qualified for appointment in the service of Pakistan shall be discriminated against in respect of any such appointment on the ground only of race, religion, caste, sex, residence or place of birth.
+- **28** Preservation of language, script and culture
+  - Subject to Article 251 any section of citizens having a distinct language, script or culture shall have the right to preserve and promote the same and subject to law, establish institutions for that purpose.
+- **29** Principles of Policy
+  - Every organ of the State must act in line with the Principles of Policy, as far as resources allow.
+- **30** Responsibility with respect to Principles of Policy
+  - The responsibility of deciding whether any action of an organ or authority of the State, or of a person performing functions on behalf of an organ or authority of the State, is in accordance with the Principles of Policy is that of the organ or authority of the State, and of the person concerned.
+- **31** Islamic way of life
+  - Steps shall be taken to enable the Muslims of Pakistan, individually and collectively, to order their lives in accordance with the fundamental principles and basic concepts of Islam and to provide facilities whereby they may be enabled to understand the meaning of life according to the Holy Quran and Sunnah.
+- **32** Promotion of local Government institutions
+  - The State shall encourage local Government institutions composed of elected representatives of the areas concerned and in such institutions special representation will be given to peasants, workers and women.
+- **33** Parochial and other similar prejudices to be discouraged
+  - The State shall discourage parochial, racial, tribal, sectarian and provincial prejudices among the citizens.
+- **34** Full participation of women in national life
+  - Steps shall be taken to ensure full participation of women in all spheres of national life.
+- **35** Protection of family, etc.
+  - The State shall protect the marriage, the family, the mother and the child.
+- **36** Protection of minorities
+  - The State shall safeguard the legitimate rights and interests of minorities, including their due representation in the Federal and Provincial services.
+- **37** Promotion of social justice and eradication of social evils
+  - The State shall: (a) promote, with special care, the educational and economic interests of backward classes or areas; (b) remove illiteracy and provide free and compulsory secondary education within minimum possible period; (c) make technical and professional education generally available and higher education equally accessible to all on the basis of merit; (d) ensure inexpensive and expeditious justice; (e) make provision for securing just and humane conditions of work, ensuring that children and women are not employed in vocations unsuited to their age or sex; (f) enable people of different areas, through education, training, agricultural and industrial development and other methods, to participate fully in all forms of national activities; (g) prevent prostitution, gambling and taking of injurious drugs, printing, publication, circulation and display of obscene literature and advertisements; (h) prevent the consumption of alcoholic liquor otherwise than for medicinal and, in the case of non-Muslims, religious purposes; and (i) decentralise the Government administration so as to facilitate expeditious disposal of its business to meet the convenience and requirements of the public.
+- **38** Promotion of social and economic well-being of the people
+  - The State shall: (a) secure the well-being of the people, irrespective of sex, caste, creed or race, by raising their standard of living; (b) provide for all citizens, within the available resources of the country, facilities for work and adequate livelihood with reasonable rest and leisure; (c) provide for all persons employed in the service of Pakistan or otherwise, social security by compulsory social insurance or other means; (d) provide basic necessities of life, such as food, clothing, housing, education and medical relief, for all citizens who are permanently or temporarily unable to earn their livelihood; (e) reduce disparity in the income and earnings of individuals. Riba is to be eliminated before 1 January 2028.
+- **39** Participation of people in Armed Forces
+  - The State shall enable people from all parts of Pakistan to participate in the Armed Forces of Pakistan.
+- **40** Strengthening bonds with Muslim world and promoting international peace
+  - The State shall endeavour to preserve and strengthen fraternal relations among Muslim countries based on Islamic unity, support the common interests of the peoples of Asia, Africa and Latin America, promote international peace and security, foster goodwill and friendly relations among all nations and encourage the settlement of international disputes by peaceful means.
+
+## Part III: The Federation of Pakistan
+
+- **41** The President
+  - The President is head of State. A candidate must be a Muslim and at least 45 years old.
+- **42** Oath of President
+- **43** Conditions of President's office
+- **44** Term of office of President
+- **45** President's power to grant pardon, etc
+- **46** President to be kept informed
+- **47** Removal or impeachment of President
+- **48** President to act on advice, etc
+  - The President acts on the advice of the Cabinet or Prime Minister. The President may ask for reconsideration within 15 days, and must then act on the renewed advice within 10 days.
+- **49** Chairman or Speaker to act as, or perform functions of, President
+- **50** Majlis-e-Shoora (Parliament)
+  - There shall be a Majlis-e-Shoora (Parliament) of Pakistan consisting of the President and two Houses to be known respectively as the National Assembly and the Senate.
+- **51** National Assembly
+  - The National Assembly has 336 seats: 266 general, 60 for women and 10 for non-Muslims. The voting age is 18.
+- **52** Duration of National Assembly
+- **53** Speaker and Deputy Speaker of National Assembly
+- **54** Summoning and prorogation of Majlis-e-Shoora (Parliament)
+- **55** Voting in Assembly and quorum
+- **56** Address by President
+- **57** Right to speak in Majlis-e-Shoora (Parliament)
+- **58** Dissolution of the National Assembly
+- **59** The Senate
+  - The Senate has 96 members.
+- **60** Chairman and Deputy Chairman
+- **61** Other provisions relating to Senate
+- **62** Qualifications for membership of Majlis-e-Shoora (Parliament)
+  - A person shall not be qualified to be elected or chosen as a member of Majlis-e-Shoora (Parliament) unless he is a citizen of Pakistan, is of the age of twenty-five years or more and is enrolled as a voter, is of good character and is not commonly known as one who violates Islamic Injunctions, has adequate knowledge of Islamic teachings and practises obligatory duties prescribed by Islam as well as abstains from major sins, is sagacious, righteous and non-profligate, honest and ameen.
+- **63** Disqualifications for membership of Majlis-e-Shoora (Parliament)
+- **63A** Disqualification on grounds of defection, etc
+- **64** Vacation of seats
+- **65** Oath of members
+- **66** Privileges of members, etc.
+- **67** Rules of procedure, etc
+- **68** Restriction on discussion in Majlis-e-Shoora (Parliament)
+- **69** Courts not to inquire into proceedings of Majlis-e-Shoora (Parliament)
+- **70** Introduction and passing of Bills
+- **71** [Omitted]
+- **72** Procedure at joint sittings
+- **73** Procedure with respect to Money Bills
+- **74** Federal Government's consent required for financial measures
+- **75** President's assent to Bills
+- **76** Bill not to lapse on prorogation, etc
+- **77** Tax to be levied by law only
+- **78** Federal Consolidated Fund and Public Account
+- **79** Custody, etc., of Federal Consolidated Fund and Public Account
+- **80** Annual Budget Statement
+- **81** Expenditure charged upon Federal Consolidated Fund
+- **82** Procedure relating to Annual Budget Statement
+- **83** Authentication of schedule of authorized expenditure
+- **84** Supplementary and excess grants
+- **85** Votes on account
+- **86** Power to authorize expenditure when Assembly stands dissolved
+- **87** Secretariats of Majlis-e-Shoora (Parliament)
+- **88** Finance Committees
+- **89** Power of President to promulgate Ordinances
+  - The President may, when the National Assembly is not in session and is satisfied that circumstances exist which render it necessary to take immediate action, make and promulgate an Ordinance.
+- **90** The Federal Government
+- **91** The Cabinet
+  - The Cabinet aids and advises the President. The Prime Minister is elected by the votes of the majority of the total membership of the National Assembly.
+- **92** Federal Ministers and Ministers of State
+- **93** Advisers
+- **94** Prime Minister continuing in office
+- **95** Vote of no-confidence against Prime Minister
+  - A resolution for a vote of no-confidence moved by not less than twenty per centum of the total membership of the National Assembly may be passed against the Prime Minister by the votes of the majority of the total membership of the National Assembly.
+- **96** [Omitted by substitution.]
+- **96A** [No longer in force]
+- **97** Extent of executive authority of Federation
+- **98** Conferring of functions on subordinate authorities
+- **99** Conduct of business of Federal Government
+- **100** Attorney-General for Pakistan
+
+## Part IV: Provinces
+
+- **101** Appointment of Governor
+  - The President appoints a Governor for each province on the advice of the Prime Minister. A Governor must be at least 35 years old.
+- **102** Oath of Office
+- **103** Conditions of Governor's office
+- **104** Speaker Provincial Assembly to act as, or perform functions of Governor in his absence
+- **105** Governor to act on advice, etc
+- **106** Constitution of Provincial Assemblies
+- **107** Duration of Provincial Assembly
+- **108** Speaker and Deputy Speaker
+- **109** Summoning and prorogation of Provincial Assembly
+- **110** Right of Governor to address Provincial Assembly
+- **111** Right to speak in Provincial Assembly
+- **112** Dissolution of Provincial Assembly
+- **113** Qualifications and disqualifications for membership of Provincial Assembly
+- **114** Restriction on discussion in Provincial Assembly
+- **115** Provincial Government's consent required for financial measures
+- **116** Governor's assent to Bills
+- **117** Bill not to lapse on prorogation, etc.
+- **118** Provincial Consolidated Fund and Public Account
+- **119** Custody, etc., of Provincial Consolidated Fund and Public Account
+- **120** Annual Budget Statement
+- **121** Expenditure charged upon Provincial Consolidated Fund
+- **122** Procedure relating to Annual Budget Statement
+- **123** Authentication of schedule of authorized expenditure
+- **124** Supplementary and excess grant
+- **125** Votes on account
+- **126** Power to authorize expenditure when Assembly stands dissolved
+- **127** Provisions relating to National Assembly, etc., to apply to Provincial Assembly, etc.
+- **128** Power of Governor to promulgate Ordinances
+- **129** The Provincial Government
+- **130** The Cabinet
+- **131** Governor to be kept informed
+- **132** Provincial Ministers
+- **133** Chief Minister continuing in office
+- **134** [Omitted]
+- **135** [Omitted]
+- **136** Vote of no-confidence against Chief Minister
+- **137** Extent of executive authority of Province
+- **138** Conferring of functions on subordinate authorities
+- **139** Conduct of business of Provincial Government
+- **140** Advocate-General for a Province
+- **140A** Local Government
+  - Each province must set up elected local governments and give them political, administrative and financial responsibility. The Election Commission runs these elections.
+
+## Part V: Relations between Federation and Provinces
+
+- **141** Extent of Federal and Provincial laws
+  - Subject to the Constitution, Majlis-e-Shoora (Parliament) may make laws for the whole or any part of Pakistan, and a Provincial Assembly may make laws for the Province or any part thereof.
+- **142** Subject-matter of Federal and Provincial laws
+  - Majlis-e-Shoora (Parliament) shall have exclusive power to make laws with respect to any matter in the Federal Legislative List.
+- **143** Inconsistency between Federal and Provincial laws
+  - If any provision of an Act of a Provincial Assembly is repugnant to any provision of an Act of Majlis-e-Shoora (Parliament), then the Act of Majlis-e-Shoora (Parliament) shall prevail to the extent of the repugnancy.
+- **144** Power of Majlis-e-Shoora (Parliament) to legislate for one or more Provinces by consent
+- **145** Power of President to direct Governor to discharge certain functions as his Agent
+- **146** Power of Federation to confer powers, etc., on Provinces, in certain cases
+- **147** Power of the Provinces to entrust functions to the Federation
+- **148** Obligation of Provinces and Federation
+- **149** Directions to Provinces in certain cases
+- **150** Full faith and credit for public acts, etc
+- **151** Inter-Provincial trade
+- **152** Acquisition of land for Federal purposes
+- **152A** [Omitted]
+- **153** Council of Common Interests
+  - The Council of Common Interests has the Prime Minister as chair, the four Chief Ministers and three federal members.
+- **154** Functions and rules of procedure
+- **155** Complaints as to interference with water supplies
+- **156** National Economic Council
+- **157** Electricity
+- **158** Priority of requirements of natural gas
+- **159** Broadcasting and telecasting
+
+## Part VI: Finance, Property, Contracts and Suits
+
+- **160** National Finance Commission
+  - The President sets up a National Finance Commission at intervals of up to five years to recommend how tax revenue is shared.
+- **161** Natural gas and hydro-electric power
+- **162** Prior sanction of President required to Bills affecting taxation in which Provinces are interested
+- **163** Provincial taxes in respect of professions, etc.
+- **164** Grants out of Consolidated Fund
+- **165** Exemption of certain public property from taxation
+- **165A** Power of Majlis-e-Shoora (Parliament) to impose tax on the income of certain corporations, etc
+- **166** Borrowing by Federal Government
+- **167** Borrowing by Provincial Government
+- **168** Auditor-General of Pakistan
+- **169** Functions and powers of Auditor-General
+- **170** Power of Auditor-General to give directions as to accounts
+- **171** Reports of Auditor-General
+- **172** Ownerless property
+- **173** Power to acquire property and to make contracts, etc.
+- **174** Suits and proceedings
+
+## Part VII: The Judicature
+
+- **175** Establishment and jurisdiction of courts
+- **175A** Appointment of Judges to the Federal Constitutional Court, the Supreme Court, High Courts and the Federal Shariat Court
+- **175B** Constitution of Federal Constitutional Court
+- **175C** Appointment of Federal Constitutional Court Judges
+- **175D** Oath of office of the Chief Justice and other judges of the Federal Constitutional Court
+- **175E** Original jurisdiction of Federal Constitutional Court
+  - The Federal Constitutional Court decides disputes between governments, and can enforce fundamental rights in matters of public importance on an application.
+- **175F** Appellate jurisdiction of the Federal Constitutional Court
+- **175G** Review of judgments or orders by the Federal Constitutional Court
+- **175H** Advisory jurisdiction
+- **175I** Retiring age of the Chief Justice and other judges of the Federal Constitutional Court
+  - Judges of the Federal Constitutional Court retire at 68. Its Chief Justice has a three-year term.
+- **175J** Acting Chief Justice of the Federal Constitutional Court
+- **175K** Acting Judges of the Federal Constitutional Court
+- **175L** Seat of the Federal Constitutional Court
+- **176** Constitution of Supreme Court
+- **177** Appointment of Supreme Court Judges
+- **178** Oath of Office
+- **179** Retiring age
+- **180** Acting Chief Justice
+- **181** Acting Judges
+- **182** Appointment of ad-hoc Judges
+- **183** Seat of the Supreme Court
+- **184** [Omitted]
+- **185** Appellate jurisdiction of the Supreme Court
+  - The Supreme Court hears appeals from High Courts.
+- **186** [Omitted]
+- **186A** [Omitted]
+- **187** Issue and execution of processes of Federal Constitutional Court and Supreme Court
+- **188** Review of judgements or orders by the Supreme Court
+- **189** Decisions of Federal Constitutional Court and Supreme Court binding on other Courts
+- **190** Action in aid of Federal Constitutional Court and Supreme Court
+- **191** Rules of procedure
+- **191A** [Omitted]
+- **192** Constitution of High Court
+  - A High Court shall consist of a Chief Justice and so many other Judges as may be determined by law or, until so determined, as may be fixed by the President.
+- **193** Appointment of High Court Judges
+- **194** Oath of Office
+- **195** Retiring age
+- **196** Acting Chief Justice
+- **197** Additional Judges
+- **198** Seat of the High Court
+- **199** Jurisdiction of High Court
+  - High Courts can issue orders to public bodies and enforce fundamental rights when no other adequate remedy exists. Constitutional Benches use this power.
+- **200** Transfer of High Court Judges
+- **201** Decision of High Court binding on subordinate courts
+- **202** Rules of procedure
+- **202A** Constitutional Benches of High Courts
+  - Creates Constitutional Benches in High Courts.
+- **203** High Court to superintend subordinate courts
+- **203A** Provisions of Chapter to override other provisions of Constitution
+- **203B** Definitions
+- **203C** The Federal Shariat Court
+- **203CC** [Omitted]
+- **203D** Powers, jurisdiction and functions of the Court
+- **203DD** Revisional and other jurisdiction of the Court
+- **203E** Powers and procedure of the Court
+- **203F** Appeal to Supreme Court
+- **203G** Bar of jurisdiction
+- **203GG** Decision of Court binding on High Court and courts subordinate to it
+- **203H** Pending proceedings to continue, etc.
+- **203I** [Omitted]
+- **203J** Power to make rules
+- **204** Contempt of Court
+- **205** Remuneration, etc., of Judges
+- **206** Resignation
+- **207** Judge not to hold office of profit, etc.
+- **208** Officers and servants of Courts
+- **209** Supreme Judicial Council
+- **210** Power of Council to enforce attendance of persons, etc.
+- **211** Bar of jurisdiction
+- **212** Administrative Courts and Tribunals
+- **212A** [Omitted]
+- **212B** [Repealed]
+
+## Part VIII: Elections
+
+- **213** Chief Election Commissioner
+- **214** Oath of office
+- **215** Term of office of Commissioner and members
+- **216** Commissioner and members not to hold office of profit
+- **217** Acting Commissioner
+- **218** Election Commission
+- **219** Duties of Commission
+- **220** Executive authorities to assist Commission, etc
+- **221** Officers and staff
+- **222** Electoral laws
+  - Subject to the Constitution, Majlis-e-Shoora (Parliament) may by law provide for all matters relating to or connected with elections.
+- **223** Bar against double membership
+- **224** Time of election and bye-election
+- **224A** Resolution by Committee or Election Commission
+- **225** Election dispute
+- **226** Election by secret ballot
+
+## Part IX: Islamic Provisions
+
+- **227** Provisions relating to the Holy Quran and Sunnah
+  - All existing laws shall be brought in conformity with the Injunctions of Islam as laid down in the Holy Quran and Sunnah, and no law shall be enacted which is repugnant to such Injunctions.
+- **228** Composition, etc., of Islamic Council
+  - There shall be constituted an Islamic Council, referred to as the Council of Islamic Ideology, which shall have a Chairman and such number of other members, being not less than eight and not more than twenty, as the President may determine.
+- **229** Reference by Majlis-e-Shoora (Parliament), etc., to Islamic Council
+- **230** Functions of the Islamic Council
+  - The functions of the Islamic Council shall be to make recommendations to Majlis-e-Shoora (Parliament) and the Provincial Assemblies as to the ways and means of enabling and encouraging the Muslims of Pakistan to order their lives individually and collectively in all respects in accordance with the principles and concepts of Islam.
+- **231** Rules of procedure
+
+## Part X: Emergency Provisions
+
+- **232** Proclamation of emergency on account of war, internal disturbance, etc
+  - If the President is satisfied that a grave emergency exists in which the security of Pakistan, or any part thereof, is threatened by war or external aggression or by internal disturbance beyond the power of a Provincial Government to control, he may issue a Proclamation of Emergency.
+- **233** Power to suspend Fundamental Rights, etc., during emergency period
+  - Nothing in Articles 15, 16, 17, 18, 19 and 24 shall restrict the power of the State to make any law or take any executive action which it would, but for the provisions contained in those Articles, be competent to make or take, while a Proclamation of Emergency is in force.
+- **234** Power to issue Proclamation in case of failure of Constitutional machinery in a Province
+  - If the President, on receipt of a report from the Governor of a Province, is satisfied that a situation has arisen in which the Government of the Province cannot be carried on in accordance with the provisions of the Constitution, the President shall by Proclamation assume to himself, or direct the Governor to assume on behalf of the President, all or any of the functions of the Government of the Province.
+- **235** Proclamation in case of financial emergency
+  - The President can proclaim a financial emergency when the economic life or credit of Pakistan is threatened.
+- **236** Revocation of Proclamation, etc
+- **237** Majlis-e-Shoora (Parliament) may make laws of indemnity, etc
+
+## Part XI: Amendment of Constitution
+
+- **238** Amendment of Constitution
+  - The Constitution may be amended by Act of Majlis-e-Shoora (Parliament).
+- **239** Constitution, amendment Bill
+  - A Bill to amend the Constitution may originate in either House and, when the Bill has been passed by the votes of not less than two-thirds of the total membership of the House, it shall be transmitted to the other House.
+
+## Part XII: Miscellaneous
+
+- **240** Appointments to service of Pakistan and conditions of service
+- **241** Existing rules, etc., to continue
+- **242** Public Service Commission
+- **243** Command of Armed Forces
+  - Supreme command of the Armed Forces vests in the President. The Chief of Army Staff is also Chief of the Defence Forces. The post of Chairman Joint Chiefs of Staff Committee ended on 27 November 2025. The rank of Field Marshal is held for life.
+- **244** Oath of Armed Forces
+- **245** Functions of Armed Forces
+  - The Armed Forces shall, under the directions of the Federal Government, defend Pakistan against external aggression or threat of war, and, subject to law, act in aid of civil power when called upon to do so.
+- **246** Tribal Areas
+- **247** [Omitted]
+- **248** Protection to President, Governor, Minister, etc
+  - The President has criminal immunity for life, except while holding a later public office. A Governor has it during the term.
+- **249** Legal proceedings
+- **250** Salaries, allowances, etc., of the President, etc
+- **251** National language
+  - The National language of Pakistan is Urdu, and arrangements shall be made for its being used for official and other purposes within fifteen years from the commencing day. The English language may be used for official purposes until arrangements are made for its replacement by Urdu. Without prejudice to the status of the National language, a Provincial Assembly may by law prescribe measures for the teaching, promotion and use of a provincial language in addition to the national language.
+- **252** Special provisions in relation to major ports and aerodromes
+- **253** Maximum limits as to property, etc
+- **254** Failure to comply with requirement as to time does not render an act invalid
+- **255** Oath of Office
+- **256** Private armies forbidden
+  - No private organization capable of functioning as a military organization shall be formed, and any such organization shall be illegal.
+- **257** Provision relating to the State of Jammu and Kashmir
+- **258** Government of territories outside Provinces
+- **259** Awards
+- **260** Definitions
+- **261** Person acting in office not to be regarded as successor to previous occupant of office, etc
+- **262** Gregorian calendar to be used
+- **263** Gender and number
+- **264** Effect of repeal of laws
+- **265** Title of Constitution and commencement
+- **266** Repeal
+- **267** Power of President to remove difficulties
+- **267A** Power to remove difficulties
+- **267B** Removal of doubt
+- **268** Continuance in force, and adaptation of certain laws
+- **269** Validation of laws, acts, etc.
+- **270** Temporary validation of certain laws, etc.
+- **270A** Affirmation of President's Orders, etc.
+- **270AA** Declaration and continuance of laws etc.
+- **270AAA** [Omitted]
+- **270B** Elections to be deemed to be held under Constitution
+- **270BB** General election 2008
+- **270C** [Omitted]
+- **271** First National Assembly
+- **272** First Constitution of Senate
+- **273** First Provincial Assembly
+- **274** Vesting of property, assets, rights, liabilities and obligations
+- **275** Continuance in office of persons in service of Pakistan, etc.
+- **276** Oath of first President
+- **277** Transitional financial provisions
+- **278** Accounts not audited before commencing day
+- **279** Continuance of taxes
+- **280** Continuance of Proclamation of Emergency
